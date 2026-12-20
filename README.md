@@ -1,4 +1,4 @@
-# <project_name>
+# centralize-account-validation-refactor
 
 ## Class diagram
 
