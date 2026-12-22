@@ -9,15 +9,12 @@
 
 #include <string>
 #include <unordered_set>
+#include <password_policy.hpp>
 
 class AccountWorkflows {
 private:
-    std::unordered_set<std::string> accounts;
-    int minimum = 8;
-
-    bool validForRegistration(const std::string& password) const;
-    bool validForReset(const std::string& password) const;
-    bool validForImport(const std::string& password) const;
+    std::unordered_set<std::string> accounts_;
+    PasswordPolicy policy_;    
 
 public:
     AccountWorkflows() = default;
