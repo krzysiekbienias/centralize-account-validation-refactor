@@ -5,7 +5,7 @@
 string PasswordPolicy::lowerAscii(string text){
     for (char& ch : text){
         if (ch>='A' && ch<='Z'){
-            ch=ch-'A'+'a';//convert to small
+            ch=static_cast<char>(ch-'A'+'a');//convert to small
         }
     }
 return text;    
